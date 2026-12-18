@@ -1,0 +1,37 @@
+BARUCH · Benedito Amaral
+Arquivos do logotipo · Edição 01 · dezembro de 2026
+
+Todos os textos estão convertidos em curvas: os arquivos abrem iguais em qualquer computador, sem precisar das fontes instaladas.
+
+PASTAS
+  svg/  vetores para gráfica, sinalização, site e edição (escala sem perda)
+  png/  imagens com fundo transparente, 2400 px de largura, para uso digital rápido
+
+QUAL ARQUIVO USAR
+  logo-principal-positivo ............ fundos claros (marfim, branco, papéis naturais)
+  logo-principal-negativo ............ fundos escuros (azul petróleo)
+  logo-principal-grafite-bronze ...... fundo grafite, assinatura em bronze (eventos, convites)
+  logo-editorial-positivo / negativo . livros, artigos, mentorias: assinatura em itálico
+  logo-horizontal-positivo / negativo  cabeçalhos, rodapés, espaços baixos e largos
+  logo-monocromatico-petroleo / marfim relevo seco, gravação a laser, bordado, carimbo
+  monograma-positivo / negativo ...... favicon, selos, sinete, pin, redes sociais
+  monograma-monocromatico-petroleo ... gravação em uma cor
+  avatar-petroleo / grafite .......... foto de perfil (já recortado em círculo)
+
+CORES
+  Azul petróleo profundo  #142B3B   RGB 20 43 59
+  Bronze champagne        #B49A73   RGB 180 154 115   (só acento: até 5% da peça)
+  Marfim                  #F4F0E8   RGB 244 240 232
+  Grafite                 #292C2E   RGB 41 44 46
+  Cinza mineral           #A9A69F   RGB 169 166 159
+  CMYK e Pantone: definir com a gráfica a partir de prova física, no papel escolhido.
+
+TIPOGRAFIA (licença livre SIL Open Font License, uso comercial permitido)
+  Cormorant Garamond: logotipo, títulos, citações   fonts.google.com/specimen/Cormorant+Garamond
+  Jost: textos, legendas, assinatura                fonts.google.com/specimen/Jost
+
+REGRAS ESSENCIAIS
+  Área de proteção: a altura da letra B do logotipo, em todos os lados.
+  Tamanho mínimo: logotipo principal com 35 mm (impresso) ou 180 px (digital); abaixo disso, monograma.
+  Monograma: mínimo de 8 mm ou 24 px.
+  Não aplicar dourado metálico, brilho, degradê ou sombra. Não distorcer. Não somar símbolos.
