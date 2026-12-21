@@ -1,5 +1,5 @@
 /* ===================================================================
-   BARUCH · Benedito Amaral — REALTOR® RE/MAX REX
+   BARUCH · Benedito Amaral — Agente Imobiliário RE/MAX REX
    Identidade: Quiet Luxury editorial
    =================================================================== */
 
@@ -242,6 +242,7 @@ ul { list-style: none; margin: 0; padding: 0; }
 .hero__stats { display: flex; gap: clamp(1.5rem, 5vw, 3.5rem); flex-wrap: wrap; border-top: 1px solid rgba(244,240,232,.2); padding-top: 1.8rem; }
 .hero__stat { display: flex; flex-direction: column; }
 .hero__stat-value { font-family: var(--font-serif); font-size: 2rem; color: var(--bronze); }
+.hero__stat-value--sm { font-size: 1.4rem; }
 .hero__stat-label { font-size: .78rem; letter-spacing: .05em; opacity: .8; text-transform: uppercase; }
 
 /* ---------- About ---------- */
