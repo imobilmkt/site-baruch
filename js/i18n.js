@@ -127,9 +127,7 @@
       "footer.independent": "Each Office Independently Owned and Operated.",
       "footer.realtor": "Real Estate Agent",
       "footer.eho": "Equal Housing Opportunity",
-      "footer.officePhone": "Office: (561) 220-1520",
       "footer.license": "FL License # SL3668025",
-      "footer.brazilPhone": "Brazil: +55 11 97109-1775",
       "footer.rights": "All rights reserved."
     },
 
@@ -233,9 +231,7 @@
       "footer.independent": "Each Office Independently Owned and Operated.",
       "footer.realtor": "Agente Inmobiliario",
       "footer.eho": "Equal Housing Opportunity",
-      "footer.officePhone": "Oficina: (561) 220-1520",
       "footer.license": "Licencia de FL n.\u00BA SL3668025",
-      "footer.brazilPhone": "Brasil: +55 11 97109-1775",
       "footer.rights": "Todos los derechos reservados."
     }
   };
