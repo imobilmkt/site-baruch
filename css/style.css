@@ -100,8 +100,8 @@ ul { list-style: none; margin: 0; padding: 0; }
 
 /* ---------- RE/MAX — logo oficial ---------- */
 .remax-logo { display: block; }
-.remax-logo--bar { height: 34px; width: auto; }
-.remax-logo--footer { height: 46px; width: auto; }
+.remax-logo--bar { height: 46px; width: auto; }
+.remax-logo--footer { height: 60px; width: auto; }
 
 /* ---------- Compliance bar ---------- */
 .compliance-bar {
