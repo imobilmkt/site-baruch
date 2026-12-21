@@ -11,6 +11,21 @@
   var STORAGE_KEY = "baruch-lang";
   var DEFAULT_LANG = "pt";
 
+  var WHATSAPP_NUMBER = "5511971091775";
+  var whatsappMessages = {
+    pt: "Olá, Benedito! Vim pelo site BARUCH e gostaria de falar sobre um imóvel.",
+    en: "Hello, Benedito! I came from the BARUCH website and would like to talk about a property.",
+    es: "¡Hola, Benedito! Vengo del sitio BARUCH y me gustaría hablar sobre una propiedad."
+  };
+
+  function updateWhatsAppLinks(lang) {
+    var message = whatsappMessages[lang] || whatsappMessages[DEFAULT_LANG];
+    var href = "https://wa.me/" + WHATSAPP_NUMBER + "?text=" + encodeURIComponent(message);
+    document.querySelectorAll(".js-whatsapp").forEach(function (el) {
+      el.setAttribute("href", href);
+    });
+  }
+
   var translations = {
     en: {
       "meta.title": "Benedito \u201cBaruch\u201d Amaral | Real Estate Agent \u00B7 RE/MAX®",
@@ -105,12 +120,9 @@
       "contact.officeLabel": "Office",
       "contact.officePhoneLabel": "Office phone",
       "contact.siteLabel": "Office website",
-      "contact.form.name": "Name",
-      "contact.form.email": "Email",
-      "contact.form.phone": "Phone",
-      "contact.form.message": "Message",
-      "contact.form.submit": "Send message",
-      "contact.form.note": "[Connect this form to an email delivery service, such as Formspree, or your own backend, before publishing.]",
+      "contact.whatsapp.title": "Talk now on WhatsApp",
+      "contact.whatsapp.body": "A direct reply from Benedito on his Brazil WhatsApp, in Portuguese, English or Spanish.",
+      "contact.whatsapp.button": "Chat on WhatsApp",
       "footer.tagline": "BARUCH is the personal brand of Benedito Amaral, Real Estate Agent affiliated with RE/MAX®. It is not an independent brokerage.",
       "footer.independent": "Each Office Independently Owned and Operated.",
       "footer.realtor": "Real Estate Agent",
@@ -214,12 +226,9 @@
       "contact.officeLabel": "Oficina",
       "contact.officePhoneLabel": "Tel\u00E9fono de la oficina",
       "contact.siteLabel": "Sitio de la oficina",
-      "contact.form.name": "Nombre",
-      "contact.form.email": "Correo electr\u00F3nico",
-      "contact.form.phone": "Tel\u00E9fono",
-      "contact.form.message": "Mensaje",
-      "contact.form.submit": "Enviar mensaje",
-      "contact.form.note": "[Conectar este formulario a un servicio de env\u00EDo de correo, como Formspree, o a tu propio backend, antes de publicar.]",
+      "contact.whatsapp.title": "Habla ahora por WhatsApp",
+      "contact.whatsapp.body": "Respuesta directa de Benedito por su WhatsApp de Brasil, en portugu\u00E9s, ingl\u00E9s o espa\u00F1ol.",
+      "contact.whatsapp.button": "Hablar por WhatsApp",
       "footer.tagline": "BARUCH es la marca personal de Benedito Amaral, agente inmobiliario afiliado a RE/MAX®. No constituye una inmobiliaria independiente.",
       "footer.independent": "Each Office Independently Owned and Operated.",
       "footer.realtor": "Agente Inmobiliario",
@@ -272,6 +281,8 @@
     });
 
     try { localStorage.setItem(STORAGE_KEY, lang); } catch (e) { /* storage indisponível */ }
+
+    updateWhatsAppLinks(lang);
   }
 
   function init() {
@@ -283,6 +294,7 @@
     } catch (e) { /* storage indisponível */ }
 
     if (saved !== DEFAULT_LANG) applyLang(saved);
+    else updateWhatsAppLinks(saved);
 
     document.querySelectorAll(".lang-btn").forEach(function (btn) {
       btn.addEventListener("click", function () {

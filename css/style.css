@@ -102,6 +102,7 @@ ul { list-style: none; margin: 0; padding: 0; }
 .remax-logo { display: block; }
 .remax-logo--bar { height: 46px; width: auto; }
 .remax-logo--footer { height: 60px; width: auto; }
+.remax-logo--why { height: 42px; width: auto; margin-bottom: 1.2rem; }
 
 /* ---------- Compliance bar ---------- */
 .compliance-bar {
@@ -355,19 +356,21 @@ ul { list-style: none; margin: 0; padding: 0; }
 .contact-info-list strong { font-size: .75rem; letter-spacing: .08em; text-transform: uppercase; color: var(--bronze); }
 .contact-info-list a:hover { color: var(--bronze); }
 
-.contact-form { background: rgba(244,240,232,.06); border: 1px solid rgba(244,240,232,.15); padding: 2rem; }
-.form-row { margin-bottom: 1.1rem; display: flex; flex-direction: column; gap: .4rem; }
-.form-row label { font-size: .78rem; letter-spacing: .05em; text-transform: uppercase; color: var(--mineral); }
-.form-row input, .form-row textarea {
-  font-family: var(--font-sans);
-  background: rgba(244,240,232,.05);
-  border: 1px solid rgba(244,240,232,.25);
-  color: var(--marfim);
-  padding: .7rem .8rem;
-  font-size: .92rem;
+.contact-whatsapp {
+  background: rgba(244,240,232,.06);
+  border: 1px solid rgba(244,240,232,.15);
+  padding: 2.5rem 2rem;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  gap: .6rem;
 }
-.form-row input:focus, .form-row textarea:focus { outline: 1px solid var(--bronze); }
-.form-note { font-size: .72rem; color: var(--mineral); margin-top: 1rem; font-style: italic; }
+.contact-whatsapp__icon { margin-bottom: .4rem; }
+.contact-whatsapp h3 { color: var(--marfim); font-size: 1.4rem; margin: 0; }
+.contact-whatsapp p { max-width: 360px; margin: 0 0 .6rem; }
+.contact-whatsapp .btn { max-width: 320px; }
 
 /* ---------- Footer ---------- */
 .site-footer { background: var(--grafite); color: var(--marfim); padding: var(--gap-section) 24px 2rem; }

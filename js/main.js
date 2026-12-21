@@ -26,27 +26,4 @@
       });
     });
   }
-
-  // Formulário de contato — placeholder funcional via mailto até existir backend/Formspree
-  var contactForm = document.getElementById("contactForm");
-  if (contactForm) {
-    contactForm.addEventListener("submit", function (event) {
-      event.preventDefault();
-
-      var name = contactForm.name.value.trim();
-      var email = contactForm.email.value.trim();
-      var phone = contactForm.phone.value.trim();
-      var message = contactForm.message.value.trim();
-
-      var subject = encodeURIComponent("Contato pelo site — " + name);
-      var body = encodeURIComponent(
-        "Nome: " + name + "\n" +
-        "E-mail: " + email + "\n" +
-        "Telefone: " + phone + "\n\n" +
-        message
-      );
-
-      window.location.href = "mailto:beneditorealtor@gmail.com?subject=" + subject + "&body=" + body;
-    });
-  }
 })();

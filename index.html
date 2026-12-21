@@ -60,7 +60,7 @@
         <button type="button" class="lang-btn" data-lang="en">EN</button>
         <button type="button" class="lang-btn" data-lang="es">ES</button>
       </div>
-      <a href="#contato" class="btn btn--primary btn--sm" data-i18n="nav.cta">Falar com Benedito</a>
+      <a href="#" class="btn btn--primary btn--sm js-whatsapp" target="_blank" rel="noopener" data-i18n="nav.cta">Falar com Benedito</a>
       <button type="button" class="menu-toggle" id="menuToggle" aria-label="Abrir menu" aria-expanded="false" aria-controls="mainNav">
         <span></span><span></span><span></span>
       </button>
@@ -81,7 +81,7 @@
       <p class="hero__subtitle" data-i18n="hero.subtitle">Compra, venda e investimento imobiliário conduzidos com clareza, discrição e método — em português, inglês ou espanhol.</p>
       <div class="hero__actions">
         <a href="#imoveis" class="btn btn--bronze" data-i18n="hero.cta1">Ver imóveis</a>
-        <a href="#contato" class="btn btn--outline-light" data-i18n="hero.cta2">Agendar conversa</a>
+        <a href="#" class="btn btn--outline-light js-whatsapp" target="_blank" rel="noopener" data-i18n="hero.cta2">Agendar conversa</a>
       </div>
       <div class="hero__stats">
         <div class="hero__stat">
@@ -215,6 +215,7 @@
   <section class="section section--grafite" id="porque-remax">
     <div class="section__inner why-grid">
       <div class="why-grid__text">
+        <img src="assets/remax/remax-rex-horizontal-cream.png" alt="RE/MAX® REX" class="remax-logo remax-logo--why">
         <p class="eyebrow eyebrow--light" data-i18n="why.eyebrow">A rede por trás do atendimento</p>
         <h2 class="section__title section__title--light" data-i18n="why.title">Por que RE/MAX.</h2>
         <p data-i18n="why.body">Benedito atua como agente imobiliário afiliado à RE/MAX®. Cada escritório RE/MAX é independente e operado autonomamente, mas compartilha uma rede internacional de agentes, ferramentas de marketing e padrões de atuação que ampliam o alcance de cada imóvel anunciado e de cada busca em andamento.</p>
@@ -298,26 +299,15 @@
         </ul>
       </div>
 
-      <form class="contact-form" id="contactForm">
-        <div class="form-row">
-          <label for="name" data-i18n="contact.form.name">Nome</label>
-          <input type="text" id="name" name="name" required>
-        </div>
-        <div class="form-row">
-          <label for="email" data-i18n="contact.form.email">E-mail</label>
-          <input type="email" id="email" name="email" required>
-        </div>
-        <div class="form-row">
-          <label for="phone" data-i18n="contact.form.phone">Telefone</label>
-          <input type="tel" id="phone" name="phone">
-        </div>
-        <div class="form-row">
-          <label for="message" data-i18n="contact.form.message">Mensagem</label>
-          <textarea id="message" name="message" rows="4" required></textarea>
-        </div>
-        <button type="submit" class="btn btn--bronze btn--block" data-i18n="contact.form.submit">Enviar mensagem</button>
-        <p class="form-note" data-i18n="contact.form.note">[Conectar este formulário a um serviço de envio de e-mail, como Formspree ou um backend próprio, antes de publicar.]</p>
-      </form>
+      <div class="contact-whatsapp">
+        <svg class="contact-whatsapp__icon" viewBox="0 0 32 32" width="40" height="40" aria-hidden="true">
+          <circle cx="16" cy="16" r="16" fill="#25D366"/>
+          <path fill="#FFF" d="M16 7.5c-4.7 0-8.5 3.8-8.5 8.5 0 1.5.4 2.9 1.1 4.2l-1.2 4.3 4.4-1.2c1.2.6 2.6 1 4.2 1 4.7 0 8.5-3.8 8.5-8.5s-3.8-8.3-8.5-8.3Zm4.9 12.1c-.2.6-1.2 1.1-1.7 1.2-.4.1-1 .1-1.6-.1-.4-.1-.9-.3-1.5-.6-2.7-1.2-4.5-3.9-4.6-4.1-.1-.2-1.1-1.4-1.1-2.7s.7-1.9.9-2.2c.2-.2.5-.3.7-.3h.5c.2 0 .4 0 .6.4.2.5.7 1.7.8 1.8.1.2.1.3 0 .5-.1.2-.1.3-.3.5-.1.2-.3.4-.4.5-.1.2-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.2 1 2.1 1.4 2.5 1.5.3.1.5.1.7-.1.2-.2.7-.8.9-1.1.2-.3.4-.2.6-.1.2.1 1.5.7 1.8.8.3.1.4.2.5.3.1.2.1.8-.1 1.4Z"/>
+        </svg>
+        <h3 data-i18n="contact.whatsapp.title">Fale agora pelo WhatsApp</h3>
+        <p data-i18n="contact.whatsapp.body">Resposta direta de Benedito pelo WhatsApp do Brasil, em português, inglês ou espanhol.</p>
+        <a href="#" class="btn btn--bronze btn--block js-whatsapp" target="_blank" rel="noopener" data-i18n="contact.whatsapp.button">Falar no WhatsApp</a>
+      </div>
     </div>
   </section>
 
