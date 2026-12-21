@@ -11,9 +11,6 @@
   --mineral: #A9A69F;
   --white: #FFFFFF;
 
-  --remax-red: #DC1E35;
-  --remax-blue: #003DA5;
-
   --font-serif: 'Cormorant Garamond', Georgia, serif;
   --font-sans: 'Jost', 'Helvetica Neue', Arial, sans-serif;
 
@@ -101,22 +98,10 @@ ul { list-style: none; margin: 0; padding: 0; }
 .btn--outline-light { border-color: rgba(244,240,232,.5); color: var(--marfim); }
 .btn--outline-light:hover { border-color: var(--marfim); background: rgba(244,240,232,.08); }
 
-/* ---------- RE/MAX badge (placeholder até receber arquivo oficial) ---------- */
-.remax-badge {
-  font-family: var(--font-sans);
-  font-weight: 600;
-  font-size: .95rem;
-  letter-spacing: .01em;
-  white-space: nowrap;
-}
-.remax-badge--lg { font-size: 1.6rem; }
-.remax-badge__re { color: var(--grafite); }
-.remax-badge__slash { color: var(--remax-blue); }
-.remax-badge__max { color: var(--remax-red); }
-.section--petroleo .remax-badge__re,
-.section--grafite .remax-badge__re,
-.compliance-bar .remax-badge__re,
-.site-footer .remax-badge__re { color: var(--marfim); }
+/* ---------- RE/MAX — logo oficial ---------- */
+.remax-logo { display: block; }
+.remax-logo--bar { height: 34px; width: auto; }
+.remax-logo--footer { height: 46px; width: auto; }
 
 /* ---------- Compliance bar ---------- */
 .compliance-bar {
@@ -127,7 +112,7 @@ ul { list-style: none; margin: 0; padding: 0; }
 .compliance-bar__inner {
   max-width: var(--container);
   margin: 0 auto;
-  padding: .5rem 24px;
+  padding: .65rem 24px;
   display: flex;
   flex-wrap: wrap;
   gap: .4rem 1rem;
@@ -138,13 +123,8 @@ ul { list-style: none; margin: 0; padding: 0; }
 .compliance-bar__contact {
   display: flex;
   align-items: center;
-  gap: .5rem;
+  gap: .6rem;
   flex-wrap: wrap;
-}
-.compliance-bar__office {
-  color: var(--remax-red);
-  font-weight: 600;
-  letter-spacing: .05em;
 }
 .compliance-bar__sep { opacity: .5; }
 .compliance-bar__link { color: var(--marfim); }
