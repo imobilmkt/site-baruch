@@ -11,7 +11,7 @@
   var STORAGE_KEY = "baruch-lang";
   var DEFAULT_LANG = "pt";
 
-  var WHATSAPP_NUMBER = "5511971091775";
+  var WHATSAPP_NUMBER = "14076698854";
   var whatsappMessages = {
     pt: "Olá, Benedito! Vim pelo site BARUCH e gostaria de falar sobre um imóvel.",
     en: "Hello, Benedito! I came from the BARUCH website and would like to talk about a property.",
@@ -30,7 +30,7 @@
     en: {
       "meta.title": "Benedito \u201cBaruch\u201d Amaral | Real Estate Agent \u00B7 RE/MAX®",
       "meta.description": "Benedito Baruch Amaral, Real Estate Agent affiliated with RE/MAX®, serving buyers, sellers and investors in Orlando and Miami, Florida, in Portuguese, English and Spanish.",
-      "topbar.realtor": "Real Estate Agent affiliated with RE/MAX®",
+      "topbar.realtor": "Real Estate Agent affiliated with RE/MAX® REX",
       "nav.about": "About",
       "nav.services": "Services",
       "nav.listings": "Listings",
@@ -50,7 +50,7 @@
       "hero.stat3.label": "languages spoken",
       "about.eyebrow": "About",
       "about.title": "Two names, one commitment: handling every decision as if it were our own.",
-      "about.body1": "Benedito \u201cBaruch\u201d Amaral is a licensed Real Estate Agent in Florida with RE/MAX®, with a track record in the Brazilian real estate market since 2007 and international experience since 2016, through a network of strategic partnerships in Brazil, the United States and Portugal.",
+      "about.body1": "Benedito \u201cBaruch\u201d Amaral is a licensed Real Estate Agent in Florida with RE/MAX® REX, with a track record in the Brazilian real estate market since 2007 and international experience since 2016, through a global network of strategic partnerships.",
       "about.body2": "A specialist in international real estate, he holds the CIPS (Certified International Property Specialist) designation, awarded by the NAR (National Association of REALTORS\u00AE). A master\u2019s candidate in International Business, writer and author of scientific articles on real estate, he brings together experience, academic knowledge and a global outlook to guide clients in building, diversifying and internationalizing their assets.",
       "about.badge.realtor.label": "Real Estate Agent",
       "about.badge.realtor.value": "Affiliated with RE/MAX®",
@@ -123,7 +123,7 @@
       "contact.whatsapp.title": "Talk now on WhatsApp",
       "contact.whatsapp.body": "A direct reply from Benedito on his Brazil WhatsApp, in Portuguese, English or Spanish.",
       "contact.whatsapp.button": "Chat on WhatsApp",
-      "footer.tagline": "BARUCH is the personal brand of Benedito Amaral, Real Estate Agent affiliated with RE/MAX®. It is not an independent brokerage.",
+      "footer.tagline": "BARUCH is the personal brand of Benedito Paes do Amaral Neto (Benedito Amaral), a Florida-licensed Real Estate Agent affiliated with RE/MAX® REX. BARUCH is not an independent brokerage.",
       "footer.independent": "Each Office Independently Owned and Operated.",
       "footer.realtor": "Real Estate Agent",
       "footer.eho": "Equal Housing Opportunity",
@@ -134,7 +134,7 @@
     es: {
       "meta.title": "Benedito \u201cBaruch\u201d Amaral | Agente Inmobiliario \u00B7 RE/MAX®",
       "meta.description": "Benedito Baruch Amaral, Agente Inmobiliario afiliado a RE/MAX®, atendiendo a compradores, vendedores e inversionistas en Orlando y Miami, Florida, en portugu\u00E9s, ingl\u00E9s y espa\u00F1ol.",
-      "topbar.realtor": "Agente Inmobiliario afiliado a RE/MAX®",
+      "topbar.realtor": "Agente Inmobiliario afiliado a RE/MAX® REX",
       "nav.about": "Sobre m\u00ED",
       "nav.services": "Servicios",
       "nav.listings": "Propiedades",
@@ -154,7 +154,7 @@
       "hero.stat3.label": "idiomas de atenci\u00F3n",
       "about.eyebrow": "Sobre m\u00ED",
       "about.title": "Dos nombres, un mismo compromiso: cuidar cada decisi\u00F3n como propia.",
-      "about.body1": "Benedito \u201cBaruch\u201d Amaral es agente inmobiliario licenciado en Florida por RE/MAX®, con trayectoria en el mercado inmobiliario brasile\u00F1o desde 2007 y actuaci\u00F3n internacional desde 2016, a trav\u00E9s de una red de alianzas estrat\u00E9gicas en Brasil, Estados Unidos y Portugal.",
+      "about.body1": "Benedito \u201cBaruch\u201d Amaral es agente inmobiliario licenciado en Florida por RE/MAX® REX, con trayectoria en el mercado inmobiliario brasile\u00F1o desde 2007 y actuaci\u00F3n internacional desde 2016, a trav\u00E9s de una red global de alianzas estrat\u00E9gicas.",
       "about.body2": "Especialista en negocios inmobiliarios internacionales, posee la designaci\u00F3n CIPS (Certified International Property Specialist), otorgada por la NAR (National Association of REALTORS\u00AE). Maestrando en International Business, escritor y autor de art\u00EDculos cient\u00EDficos sobre bienes ra\u00EDces, integra experiencia, conocimiento acad\u00E9mico y visi\u00F3n global para orientar a sus clientes en la construcci\u00F3n, diversificaci\u00F3n e internacionalizaci\u00F3n de su patrimonio.",
       "about.badge.realtor.label": "Agente Inmobiliario",
       "about.badge.realtor.value": "Afiliado a RE/MAX®",
@@ -227,7 +227,7 @@
       "contact.whatsapp.title": "Habla ahora por WhatsApp",
       "contact.whatsapp.body": "Respuesta directa de Benedito por su WhatsApp de Brasil, en portugu\u00E9s, ingl\u00E9s o espa\u00F1ol.",
       "contact.whatsapp.button": "Hablar por WhatsApp",
-      "footer.tagline": "BARUCH es la marca personal de Benedito Amaral, agente inmobiliario afiliado a RE/MAX®. No constituye una inmobiliaria independiente.",
+      "footer.tagline": "BARUCH es la marca personal de Benedito Paes do Amaral Neto (Benedito Amaral), agente inmobiliario con licencia en Florida afiliado a RE/MAX® REX. BARUCH no es una inmobiliaria independiente.",
       "footer.independent": "Each Office Independently Owned and Operated.",
       "footer.realtor": "Agente Inmobiliario",
       "footer.eho": "Equal Housing Opportunity",
